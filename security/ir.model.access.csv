@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hostel_manager_id,access.hostel.manager,my_hostel.model_hostel_hostel,my_hostel.group_hostel_manager,1,1,1,1
+access_hostel_user_id,access.hostel.user,my_hostel.model_hostel_hostel,my_hostel.group_hostel_user,1,0,0,0
+access_hostel_wizard,access_hostel_wizard,my_hostel.model_hostel_wizard,,1,1,1,1
+access_hostel_room,access_hostel_room,my_hostel.model_hostel_room,,1,1,1,1
+access_hostel_student,access_hostel_student,my_hostel.model_hostel_student,,1,1,1,1
+access_assign_room_student_wizard_manager,access.assign.room.student.wizard.manager,my_hostel.model_assign_room_student_wizard,my_hostel.group_hostel_manager,1,1,1,1
+access_hostel_amenities,access_hostel_amenities,my_hostel.model_hostel_amenities,,1,1,1,1
+my_hostel.access_hostel_room_stage,access_hostel_room_stage,my_hostel.model_hostel_room_stage,base.group_user,1,1,1,1

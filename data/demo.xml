@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="demo_category" model="hostel_category">
+        <field name="name" >Boys hostel</field>
+    </record>
+    <record id="demo_hostel" model="hostel.hostel">
+        <field name="name">Demo Hostel</field>
+        <field name="hostel_code">H099</field>
+        <field name="capacity" eval="50"/>
+        <field name="rent" eval="30000.0"/>
+        <field name="active" eval="True"/>
+        <field name="category_id" ref="demo_category"/>
+    </record>
+    <record id="demo_student_1" model="hostel.student">
+        <field name="name">Ali </field>
+        <field name="hostel_id" ref="demo_hostel"/>
+    </record>
+      <record id="demo_student_2" model="hostel.student">
+        <field name="name">Ahmed</field>
+        <field name="hostel_id" ref="demo_hostel"/>
+    </record>
+
+  <record id="demo_student_3" model="hostel.student">
+        <field name="name">yousaf</field>
+        <field name="hostel_id" ref="demo_hostel"/>
+    </record>
+</odoo>

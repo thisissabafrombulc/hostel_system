@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="hostel_report_template">
+        <t t-foreach="docs" t-as="doc">
+            <t t-call="web.html_container">
+                <t t-call="web.basic_layout">
+                    <div class="page">
+
+                        <div style="display:flex;
+                                    justify-content:space-between;
+                                    align-items:center;
+                                    border-bottom: 2px solid black;
+                                    padding-bottom:10px;
+                                    margin-bottom:20px;">
+                            <div>
+                                <h2 style="margin:0;">
+                                    <span t-field="doc.name"/>
+                                </h2>
+                                <p style="margin:0;">
+                                    <strong>Code:</strong>
+                                    <span t-field="doc.hostel_code"/>
+                                </p>
+                                <p style="margin:0;">
+                                    <strong>Street:</strong>
+                                    <span t-field="doc.street"/>
+                                </p>
+                            </div>
+                            <div>
+                                <img src="/my_hostel/static/description/icon.png" style="max-height:80px;"/>
+                            </div>
+                        </div>
+                        <h2 class="text-center">Hostel Report</h2>
+                        <hr/>
+                        <table class="table table-bordered mt-4">
+                            <tr>
+                                <th>Hostel Name</th>
+                                <td>
+                                    <span t-field="doc.name"/>
+                                </td>
+                                <th>Hostel Code</th>
+                                <td>
+                                    <span t-field="doc.hostel_code"/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Category</th>
+                                <td>
+                                    <span t-field="doc.category_id"/>
+                                </td>
+                                <th>Street</th>
+                                <td>
+                                    <span t-field="doc.street"/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Capacity</th>
+                                <td>
+                                    <span t-field="doc.capacity"/>
+                                </td>
+                                <th>Availability</th>
+                                <td>
+                                    <span t-field="doc.availability"/>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Rent</th>
+                                <td>
+                                    <span t-field="doc.rent"/>
+                                </td>
+                                <th>Total Amount</th>
+                                <td>
+                                    <span t-field="doc.total_amount"/>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <h4 class="mt-4">Students</h4>
+                        <table class="table table-bordered table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Gender</th>
+                                    <th>Status</th>
+                                    <th>Admission Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <t t-foreach="doc.student_ids" t-as="student">
+                                    <tr>
+                                        <td>
+                                            <span t-field="student.name"/>
+                                        </td>
+                                        <td>
+                                            <span t-field="student.gender"/>
+                                        </td>
+                                        <td>
+                                            <span t-field="student.status"/>
+                                        </td>
+                                        <td>
+                                            <span t-field="student.admission_date"/>
+                                        </td>
+                                    </tr>
+                                </t>
+                            </tbody>
+                        </table>
+
+                        <div style="border-top: 2px solid black;
+                                    margin-top:420px;
+                                    padding-top:20px;
+                                    display:flex;
+                                    justify-content:space-between;">
+                            <div>
+                                <strong>Date:</strong>
+                                <span t-esc="context_timestamp(datetime.datetime.now()).strftime('%d/%m/%Y')"/>
+                            </div>
+                            <div>
+
+                                <strong>Page:</strong>
+
+                                <span t-esc="doc_index + 1"/>
+
+                                <strong>/</strong>
+
+                                <span t-esc="len(docs)"/>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

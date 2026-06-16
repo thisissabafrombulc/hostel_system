@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo >
+    <data noupdate="1">
+
+    <record id="module_category_hostel" model="ir.module.category">
+        <field name="name">Hostel Management</field>
+        <field name="sequence">31</field>
+    </record>
+
+    <record id="group_hostel_manager" model="res.groups">
+        <field name="name">Hostel Manager</field>
+        <field name="category_id" ref="module_category_hostel"/>
+        <field name="implied_ids"
+               eval="[(4, ref('group_hostel_user'))]"/>
+        <field name="users"
+               eval="[(4, ref('base.user_admin'))]"/>
+    </record>
+
+    <record id="group_hostel_user" model="res.groups">
+        <field name="name">Hostel User</field>
+        <field name="category_id" ref="base.module_category_hidden"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+    </record>
+    <record id="hostel_user_rule" model="ir.rule">
+        <field name="name">hostel user rule</field>
+        <field name="model_id" ref="model_hostel_hostel"/>
+        <field name="groups" eval="[(4,ref('group_hostel_user'))]"/>
+        <field name="domain_force">
+               [('is_public','=',True)]
+        </field>
+    </record>
+    <record id="hostel_manager_rule" model="ir.rule">
+        <field name="name">Hostel manager rule</field>
+        <field name="model_id" ref="model_hostel_hostel"/>
+        <field name="groups" eval="[(4, ref('group_hostel_manager'))]"/>
+        <field name="domain_force">
+              [(1, '=', 1)]
+        </field>
+    </record>
+    </data>
+</odoo>

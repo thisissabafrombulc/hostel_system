@@ -1,0 +1,1461 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* my_hostel
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-22 06:59+0000\n"
+"PO-Revision-Date: 2026-05-22 06:59+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__type
+msgid ""
+"- Contact: Use this to organize the contact details of employees of a given company (e.g. CEO, CFO, ...).\n"
+"- Invoice Address: Preferred address for all invoices. Selected by default when you invoice an order that belongs to this company.\n"
+"- Delivery Address: Preferred address for all deliveries. Selected by default when you deliver an order that belongs to this company.\n"
+"- Other: Other address for the company (e.g. subsidiary, ...)"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid ""
+"<span class=\"o_stat_text\">\n"
+"                                    Students\n"
+"                                </span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_kanban
+msgid "<span>Capacity</span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_kanban
+msgid "<span>Floor:</span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_kanban
+msgid "<span>Hostel:</span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_kanban
+msgid "<span>Rent</span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_kanban
+msgid "<span>Room No:</span>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "<strong> / </strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "<strong> Page: </strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "<strong>/</strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "<strong>Code:</strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "<strong>Date:</strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "<strong>Gender: </strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "<strong>Page:</strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "<strong>Street:</strong>"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_needaction
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_base_archive__active
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__active
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__active
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__active
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__active
+msgid "Active"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__active_lang_count
+msgid "Active Lang Count"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_exception_decoration
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_state
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_type_icon
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+msgid "Add Details"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__type
+msgid "Address Type"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__admission_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__admission_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__admission_date
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Admission Date"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_hostel_room
+#: model:ir.ui.menu,name:my_hostel.menu_all_hostel_room
+msgid "All Hostel Room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.res_config_settings_view_form
+msgid "Allow users to hostel user"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__hostel_amenities_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__hostel_amenities_ids
+msgid "Amenities"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+msgid "Archive"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_assign_room_student_wizard
+#: model:ir.ui.menu,name:my_hostel.hostel_assign_room_menu
+msgid "Assign Room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_assign_room_student_wizard
+msgid "Assign Room Student Wizard"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.assign_room_studeny_wizard_from
+msgid "Assign room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_attachment_count
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__availability
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__availability
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Availability"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_room__state__available
+msgid "Available"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__avatar_1920
+msgid "Avatar"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__avatar_1024
+msgid "Avatar 1024"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__avatar_128
+msgid "Avatar 128"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__avatar_256
+msgid "Avatar 256"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__avatar_512
+msgid "Avatar 512"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__bank_ids
+msgid "Banks"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__barcode
+msgid "Barcode"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_base_archive
+msgid "Base Archive"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__is_blacklisted
+msgid "Blacklist"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_bounce
+msgid "Bounce"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__cancel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__capacity
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__capacity
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__capacity
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__capacity
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Capacity"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__category_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__category_id
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Category"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__channel_ids
+msgid "Channels"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__employee
+msgid "Check this box if this contact is an Employee."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__child_ids
+msgid "Child Categories"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__city
+msgid "City"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__hostel_code
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__hostel_code
+msgid "Code"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__color
+msgid "Color Index"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__commercial_partner_id
+msgid "Commercial Entity"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__company_id
+msgid "Company"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__company_registry
+msgid "Company ID"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__company_name
+msgid "Company Name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__commercial_company_name
+msgid "Company Name Entity"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__company_type
+msgid "Company Type"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__contact_address
+msgid "Complete Address"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__complete_name
+msgid "Complete Name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_res_partner
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__child_ids
+msgid "Contact"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__country_id
+msgid "Country"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__country_code
+msgid "Country Code"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__create_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__create_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__currency_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__date
+msgid "Date"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__admission_date
+msgid "Date of admission in hostel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__discharge_date
+msgid "Date on which student discharge"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__description
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__description
+msgid "Description"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__details_added
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__details_added
+msgid "Details"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__discharge
+msgid "Discharge"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__discharge_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__discharge_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__discharge_date
+msgid "Discharge Date"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Discharge date"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__display_name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__paid
+msgid "Done"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_room__state__draft
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__draft
+msgid "Draft"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__duration
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__duration
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__duration
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Duration"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__duration
+msgid "Duration of living in months"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__email
+msgid "Email"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__employee
+msgid "Employee"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_res_config_settings__group_start_date
+#: model_terms:ir.ui.view,arch_db:my_hostel.res_config_settings_view_form_inherit_hostel
+msgid "Enable Start Date Feature"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__gender__female
+msgid "Female"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_view_search
+msgid "Floor"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__floor_no
+msgid "Floor number"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_follower_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_partner_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__activity_type_icon
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__email_formatted
+msgid "Formatted Email"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__gender
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Gender"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__partner_latitude
+msgid "Geo Latitude"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__partner_longitude
+msgid "Geo Longitude"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+msgid "Get Hostels"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_view_search
+msgid "Group By"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__has_message
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_view_search
+msgid "High Capacity"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_view_search
+msgid "High Rent"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__hostel_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__hostel_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__hostel_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__hostel_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__hostel_id
+#: model:ir.ui.menu,name:my_hostel.hostel_main_menu
+#: model:ir.ui.menu,name:my_hostel.hostel_type_menu
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_view_search
+#: model_terms:ir.ui.view,arch_db:my_hostel.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+msgid "Hostel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_hostel_amenities
+msgid "Hostel Amenities"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_hostel_category
+msgid "Hostel Category"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Hostel Code"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.constraint,message:my_hostel.constraint_hostel_hostel_copy_hostel_code_unique
+#: model:ir.model.constraint,message:my_hostel.constraint_hostel_hostel_hostel_code_unique
+msgid "Hostel Code must be unique!"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_hostel_copy
+#: model:ir.model,name:my_hostel.model_hostel_hostel_copy
+#: model:ir.ui.menu,name:my_hostel.hostel_copy_menu
+msgid "Hostel Copy"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__hostel_email
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__hostel_email
+msgid "Hostel Email"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Hostel Info"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.module.category,name:my_hostel.module_category_hostel
+msgid "Hostel Management"
+msgstr ""
+
+#. module: my_hostel
+#: model:res.groups,name:my_hostel.group_hostel_manager
+msgid "Hostel Manager"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__hostel_name
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Hostel Name"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Hostel Report"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_hostel_room
+#: model:ir.ui.menu,name:my_hostel.menu_custom_hostel_room
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Hostel Room"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_activity
+msgid "Hostel Rooms"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.res_config_settings_view_form_inherit_hostel
+msgid "Hostel Settings"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_hostel_student
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_student_form
+msgid "Hostel Student"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_res_config_settings__group_hostel_user
+#: model:res.groups,name:my_hostel.group_hostel_user
+#: model_terms:ir.ui.view,arch_db:my_hostel.res_config_settings_view_form
+msgid "Hostel User"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_hostel_wizard
+#: model:ir.model,name:my_hostel.model_hostel_wizard
+#: model:ir.ui.menu,name:my_hostel.hostel_wizard_menu
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_wizard_form
+msgid "Hostel Wizard"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.hostel_room_category_action
+msgid "Hostel categories"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Hostel name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.report,name:my_hostel.action_hostel_report
+msgid "Hostel report"
+msgstr ""
+
+#. module: my_hostel
+#: model:res.groups,name:my_hostel.group_start_date
+msgid "Hostel start date feature"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__im_status
+msgid "IM Status"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_exception_icon
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__activity_exception_icon
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__message_needaction
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__message_has_error
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__image_1920
+msgid "Image"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__industry_id
+msgid "Industry"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model,name:my_hostel.model_hostel_hostel
+msgid "Information about hostel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__contact_address_inline
+msgid "Inlined Complete Address"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_is_follower
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__is_hostel_rector
+#: model:ir.model.fields,field_description:my_hostel.field_res_partner__is_hostel_rector
+#: model:ir.model.fields,field_description:my_hostel.field_res_users__is_hostel_rector
+msgid "Is Hostel Rector?"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__is_public
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__is_public
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__is_public
+msgid "Is Public"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__is_company
+msgid "Is a Company"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__function
+msgid "Job Position"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__lang
+msgid "Language"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__write_uid
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__write_date
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Log Category With Amount"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Make Available"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Make Occupied"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__gender__male
+msgid "Male"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_has_error
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__mobile
+msgid "Mobile"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__my_activity_date_deadline
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_amenities__name
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__name
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_date_deadline
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_summary
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_type_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__email_normalized
+msgid "Normalized Email"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__notes
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__notes
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__comment
+msgid "Notes"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_needaction_counter
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__message_has_error_counter
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__message_needaction_counter
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__message_has_error_counter
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_room__state__occupied
+msgid "Occupied"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Open room category"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__gender__other
+msgid "Other"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__parent_id
+msgid "Parent Category"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_category__parent_path
+msgid "Parent Path"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__parent_name
+msgid "Parent name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__pending
+msgid "Pending"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__phone
+msgid "Phone"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_amenities__name
+msgid "Provided Hostel Amenity"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__ref
+msgid "Reference"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__ref_doc_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__ref_doc_id
+msgid "Reference Document"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__parent_id
+msgid "Related Company"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Remove Room Members"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__rent
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__rent
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__rent
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__rent
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Rent"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields.selection,name:my_hostel.selection__hostel_student__status__reservation
+msgid "Reservation"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__activity_user_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Return Room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_assign_room_student_wizard__room_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__room_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__room_id
+msgid "Room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.hostel_room_availability_action
+#: model:ir.model,name:my_hostel.model_hostel_room_availability
+#: model:ir.ui.menu,name:my_hostel.hostel_room_availability_menu
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_room_availability_list_view
+msgid "Room Availability"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__room_category_id
+msgid "Room Category"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Room details"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Room id"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__name
+msgid "Room name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__room_no
+msgid "Room number"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.ui.menu,name:my_hostel.hostel_room_menu
+msgid "Rooms"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__user_id
+msgid "Salesperson"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_wizard_form
+msgid "Save"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__hostel_id
+msgid "Select Hostel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__hostel_id
+msgid "Select hostel"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__room_id
+msgid "Select room"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__self
+msgid "Self"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Set to Draft"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.hostel_config_settings_action
+#: model:ir.ui.menu,name:my_hostel.hostel_setting_menu
+msgid "Settings"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__partner_share
+msgid "Share Partner"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__signup_expiration
+msgid "Signup Expiration"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__signup_token
+msgid "Signup Token"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__signup_type
+msgid "Signup Token Type"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__signup_valid
+msgid "Signup Token is Valid"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__signup_url
+msgid "Signup URL"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__starred_message_ids
+msgid "Starred Message"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__state_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__state_id
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__state
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__state_id
+msgid "State"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__status
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Status"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__activity_state
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__street
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__street
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__street
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Street"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__street2
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__street2
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__street2
+msgid "Street2"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Student Name"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__student_per_room
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__student_per_room
+msgid "Student Per Room"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Student info"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.report,name:my_hostel.action_student_report
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_student_report_template
+msgid "Student report"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.actions.act_window,name:my_hostel.action_hostel_student
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__student_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__student_ids
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room__student_ids
+#: model:ir.ui.menu,name:my_hostel.hostel_student_menu
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_student_graph
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_student_pivot
+msgid "Students"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__category_id
+msgid "Tags"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__vat
+msgid "Tax ID"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "Technical_info"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__vat
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__user_id
+msgid "The internal user in charge of this contact."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__tz
+msgid "Timezone"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__tz_offset
+msgid "Timezone offset"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__title
+msgid "Title"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__total_amount
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__total_amount
+#: model_terms:ir.ui.view,arch_db:my_hostel.hostel_report_template
+msgid "Total Amount"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_room_availability__total_students
+msgid "Total Students"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_room__activity_exception_decoration
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__barcode
+msgid "Use a barcode to identify this contact."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__user_ids
+msgid "Users"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__website
+msgid "Website Link"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,help:my_hostel.field_hostel_student__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_student__zip
+msgid "Zip"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.assign_room_studeny_wizard_from
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "cancel"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_room_form
+msgid "pricing info"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__remarks
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__remarks
+msgid "remarks"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.view_hostel_form_view
+msgid "see all hostels"
+msgstr ""
+
+#. module: my_hostel
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel__date_start
+#: model:ir.model.fields,field_description:my_hostel.field_hostel_hostel_copy__date_start
+msgid "start Date"
+msgstr ""
+
+#. module: my_hostel
+#: model_terms:ir.ui.view,arch_db:my_hostel.assign_room_studeny_wizard_from
+msgid "update"
+msgstr ""

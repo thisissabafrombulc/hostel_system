@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_student_report" model="ir.actions.report">
+        <field name="name">Student report</field>
+        <field name="model">hostel.student</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">my_hostel.hostel_student_report_template</field>
+        <field name="report_file">my_hostel.hostel_student_report_template</field>
+        <field name="binding_model_id" ref="model_hostel_student"/>
+        <field name="binding_type">report</field>
+
+    </record>
+
+</odoo>

@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Action -->
+    <record id="action_hostel" model="ir.actions.act_window">
+        <field name="name">Hostel</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">hostel.hostel</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <record id="category_to_remove" model="hostel.category">
+        <field name="name">Single Sharing</field>
+    </record>
+
+    <record id="category_not_remove" model="hostel.category">
+        <field name="name">Double Sharing</field>
+    </record>
+    <delete model="hostel.category" id="category_to_remove"/>
+    <record id="hostel_room_category_action" model="ir.actions.act_window">
+        <field name="name">Hostel categories</field>
+        <field name="res_model">hostel.category</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menu -->
+    <menuitem id="hostel_main_menu" name="Hostel" sequence="1"/>
+    <menuitem id="hostel_type_menu" name="Hostel"
+              parent="hostel_main_menu"
+              action="my_hostel.action_hostel"
+              sequence="1"/>
+
+    <!-- Hostel Form View -->
+    <record id="view_hostel_form_view" model="ir.ui.view">
+        <field name="name">hostel.hostel.form.view</field>
+        <field name="model">hostel.hostel</field>
+        <field name="arch" type="xml">
+            <form string="Hostel">
+                <header>
+                    <button name="do_archive" string="Archive"
+                            type="object" class="btn-secondary"/>
+                    <button name="get_all_hostels" string="Get Hostels"
+                            type="object" class="btn-primary"/>
+                    <button name="log_all_hostels" string="see all hostels"
+                            type="object"/>
+                    <button name="add_details"
+                            string="Add Details"
+                            type="object"
+                            class="btn-primary"
+                            groups="my_hostel.group_hostel_manager"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button"
+                                name="%(action_hostel_room)d"
+                                type="action"
+                                icon="fa_building"
+                                context="{'search_default_hostel_id':active_id}">
+                             <field string="Rooms" name="rooms_count" widget="statinfo"/>
+                        </button>
+                    </div>
+                    <group>
+                        <field name="name"/>
+                        <field name="hostel_code"/>
+                        <field name="category_id"/>
+                        <field name="street"/>
+                        <field name="street2"/>
+                        <field name="description"/>
+                        <field name="active"/>
+                        <field name="capacity"/>
+                        <field name="rent"/>
+                        <field name="currency_id"/>
+                        <field name="total_amount"/>
+                        <field name="hostel_amenities_ids" widget="many2many_tags"/>
+                        <field name="student_per_room"/>
+                        <field name="student_ids"/>
+                        <field name="availability" readonly="1"/>
+                        <field name="admission_date"/>
+                        <field name="discharge_date"/>
+                        <field name="duration" readonly="1"/>
+                        <field name="ref_doc_id"/>
+                        <field name="hostel_email"/>
+                        <field name="remarks"/>
+                        <field name="is_public"/>
+                        <field name="notes"/>
+                        <field name="details_added"/>
+                    </group>
+                    <notebook>
+                        <page string="Students">
+                            <field name="student_ids">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="gender"/>
+                                    <field name="active"/>
+                                    <field name="hostel_id"/>
+                                    <field name="hostel_name" readonly="1"/>
+                                    <field name="phone"/>
+                                    <field name="email"/>
+                                    <field name="street"/>
+                                    <field name="city"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Hostel Tree View -->
+    <record id="view_hostel_tree_view" model="ir.ui.view">
+        <field name="name">hostel.hostel.tree.view</field>
+        <field name="model">hostel.hostel</field>
+        <field name="arch" type="xml">
+            <tree default_order="rent asc">
+                <field name="name"/>
+                <field name="hostel_code"/>
+                <field name="category_id"/>
+                <field name="rent"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Partner View -->
+    <record id="view_partner_form_inherit_hostel" model="ir.ui.view">
+        <field name="name">res.partner.form.inherit.hostel</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='phone']" position="after">
+                <field name="is_hostel_rector"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Hostel Copy -->
+    <record id="action_hostel_copy" model="ir.actions.act_window">
+        <field name="name">Hostel Copy</field>
+        <field name="res_model">hostel.hostel.copy</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+    <menuitem id="hostel_copy_menu" name="Hostel Copy"
+              parent="hostel_main_menu"
+              action="my_hostel.action_hostel_copy"
+              sequence="2"/>
+
+    <!-- Wizard Form -->
+    <record id="view_hostel_wizard_form" model="ir.ui.view">
+        <field name="name">hostel.wizard.form</field>
+        <field name="model">hostel.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Hostel Wizard">
+                <group>
+                    <field name="hostel_id"/>
+                    <field name="reason"/>
+                    <field name="date"/>
+                </group>
+                <footer>
+                    <button string="Save" type="object"
+                            name="action_save" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"
+                            class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Wizard Action -->
+    <record id="action_hostel_wizard" model="ir.actions.act_window">
+        <field name="name">Hostel Wizard</field>
+        <field name="res_model">hostel.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+    <menuitem id="hostel_wizard_menu" name="Hostel Wizard"
+              parent="hostel_main_menu"
+              action="my_hostel.action_hostel_wizard"
+              sequence="3"/>
+
+    <!-- Hostel Room Action -->
+    <record id="action_hostel_room" model="ir.actions.act_window">
+        <field name="name">Hostel Rooms</field>
+        <field name="res_model">hostel.room</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Hostel Room Menu -->
+    <menuitem id="hostel_room_menu" name="Rooms"
+              parent="hostel_main_menu"
+              action="my_hostel.action_hostel_room"
+              sequence="5"/>
+    <record id="action_hostel_room_tree" model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_hostel_room"/>
+        <field name="view_id" ref="view_hostel_room_tree"/>
+        <field name="view_mode">tree</field>
+        <field name="sequence" eval="1"/>
+    </record>
+
+    <record id="action_hostel_room_form" model="ir.actions.act_window.view">
+        <field name="act_window_id" ref="action_hostel_room"/>
+        <field name="view_id" ref="view_hostel_room_form"/>
+        <field name="view_mode">form</field>
+        <field name="sequence" eval="2"/>
+    </record>
+
+    <!-- Hostel Room Form View -->
+    <record id="view_hostel_room_form" model="ir.ui.view">
+        <field name="name">hostel.room.form.view</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <form string="Hostel Room" create="True" edit="True" delete="false">
+                <header>
+                    <button
+                            name="action_remove_room_members"
+                            string="Remove Room Members"
+                            type="object"
+                            class="btn-primary oe_read_only"/>
+                    <button
+                            name="action_category_with_amount"
+                            string="Log Category With Amount"
+                            type="object"/>
+                    <button
+                            name="return_room"
+                            string="Return Room"
+                            type="object"
+                            groups="my_hostel.group_hostel_user"/>
+                    <button
+                            type="action"
+                            name="%(my_hostel.hostel_room_category_action)d"
+                            string="Open room category"
+                            class="btn-default"/>
+                    <field name="stage_id"
+                           widget="statusbar"
+                           options="{'clickable': '1', 'fold_field': 'fold'}"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button type="object"
+                                class="oe_stat_button"
+                                icon="fa-users"
+                                name="action_open_students">
+                            <div class="o_stat_info">
+                                <span class="oe_stat_value">
+                                    <field name="student_ids" widget="statinfo"/>
+                                </span>
+                                <span class="o_stat_text">
+                                    Students
+                                </span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name"/>
+                        </h1>
+                    </div>
+                    <group name="room_basic_info">
+                        <group name="room_left_col" string="Room details">
+                            <field name="name"/>
+                            <field name="room_no" invisible="not name"/>
+                            <field name="floor_no" required="hostel_id"/>
+                            <newline/>
+                            <field name="hostel_id" readonly="student_ids !=[[6,False,[]]]"/>
+                        </group>
+                        <group name="room_right_col" string="pricing info">
+                            <field name="capacity" readonly="rent>0"/>
+                            <field name="rent"/>
+                            <field name="room_category_id" widget="many2one" required="capacity>2"/>
+                            <field name="student_ids" invisible="1"/>
+                            <field name="popularity" widget="priority"/>
+                            <field name="hostel_amenities_ids" widget="many2many_tags"
+                                   options="{'color_field': 'color', 'no_create_edit': True}"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Students">
+                            <field name="student_ids">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="gender"/>
+                                    <field name="status"/>
+                                    <field name="hostel_id"/>
+                                    <field name="admission_date"/>
+                                    <field name="discharge_date"/>
+                                </tree>
+                                <form>
+                                    <sheet>
+                                        <group string="Student info">
+                                            <field name="name"/>
+                                            <field name="gender"/>
+                                            <field name="status"/>
+                                        </group>
+                                        <group string="Hostel Info">
+                                            <field name="hostel_id"/>
+                                            <field name="room_id"/>
+                                            <field name="admission_date"/>
+                                            <field name="discharge_date"/>
+                                            <field name="duration"/>
+                                        </group>
+                                    </sheet>
+                                </form>
+                            </field>
+                        </page>
+                        <page string="Technical_info" name="technical_page"
+                              groups="base.group_no_one">
+                            <field name="room_no" readonly="1"/>
+                            <field name="floor_no" invisible="1"/>
+                            <field name="capacity" readonly="1"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="o_attachment_preview"
+                     options="{'types':['image','pdf'],'order':'desc'}"/>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"
+                           widget="mail_followers"/>
+                    <field name="message_ids"
+                           widget="mail_thread"/>
+                    <field name="activity_ids"
+                           widget="mail_activity"/>
+                </div>
+                <footer invisible="1">
+                    <button string="Save" type="object"
+                            name="action_remove_room_members"
+                            class="btn-primary"/>
+                    <button string="cancel" special="cancel"
+                            class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <!-- Hostel Room Tree View -->
+    <record id="view_hostel_room_tree" model="ir.ui.view">
+        <field name="name">hostel.room.tree.view</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="room_no"/>
+                <field name="floor_no"/>
+                <field name="hostel_id"/>
+                <field name="capacity"/>
+                <field name="rent"/>
+            </tree>
+        </field>
+    </record>
+    <record id="hostel_room_view_form_minimal" model="ir.ui.view">
+        <field name="name">Hostel room form</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="name"/>
+                    <field name="room_no"/>
+                    <field name="hostel_id" required="1"/>
+                    <field name="floor_no"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <!-- Hostel Room Kanban View -->
+    <record id="view_hostel_room_kanban" model="ir.ui.view">
+        <field name="name">hostel.room.kanban.view</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_mobile" sample="1"
+                    default_group_by="stage_id"
+                    on_create="quick_create"
+                    quick_create_view="my_hostel.hostel_room_view_form_minimal"
+                    group_create="false"
+                    group_delete="false"
+                    group_edit="false"
+                    archivable="false"
+                    quick_create="true">
+
+                <field name="name"/>
+                <field name="room_no"/>
+                <field name="floor_no"/>
+                <field name="capacity"/>
+                <field name="rent"/>
+                <field name="hostel_id"/>
+                <field name="stage_id"/>
+                <field name="color"/>
+                <field name="activity_state"/>
+                <field name="hostel_amenities_ids"/>
+                <field name="popularity"/>
+                <Progressbar
+                        field="popularity"
+                        colors='{"Low":"success","Medium":"Warning","high":"danger"}'/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div t-attf-class="#{kanban_color(record.color)} oe_kanban_global_click">
+                            <div class="o_dropdown_kanban dropdown">
+                                <a class="dropdown-toggle o-no-caret btn" role="button" data-toggle="dropdown">
+                                    <span class="fa fa-ellipsis-v"></span>
+                                </a>
+                                <div class="dropdown-menu" role="menu">
+                                    <t t-if="widget.editable">
+                                        <a role="menuitem" type="edit" class="dropdown-item">Edit</a>
+                                    </t>
+                                    <t t-if="widget.deletable">
+                                        <a role="menuitem" type="delete" class="dropdown-item">Delete</a>
+                                    </t>
+                                    <ul class="oe_kanban_colorpicker" data-field="color"/>
+                                </div>
+                            </div>
+                            <div class="oe_kanban_content">
+                                <div class="oe_kanban_card">
+                                    <div>
+                                        <i class="fa fa-bed"></i>
+                                        <b>
+                                            <field name="name"/>
+                                        </b>
+                                    </div>
+                                    <div class="text-muted">
+                                        <i class="fa fa-building"/>
+                                        <field name="hostel_id"/>
+                                    </div>
+                                    <span class="oe_kanban_list_many2many">
+                                        <field name="hostel_amenities_ids" widget="many2many_tags"
+                                               options="{'color_field': 'color'}"/>
+                                    </span>
+                                    <div>
+                                        <field name="popularity" widget="priority"/>
+                                    </div>
+                                    <div>
+                                        <field name="activity_ids" widget="kanban_activity"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="hostel_room_view_form_inherit" model="ir.ui.view">
+        <field name="name">Hostel Room Form Inherit</field>
+        <field name="model">hostel.room</field>
+        <field name="inherit_id" ref="my_hostel.view_hostel_room_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='room_left_col']" position="inside">
+                <field name="floor_no"/>
+                <field name="capacity" position="attributes">
+                    <attribute name="invisible">1</attribute>
+                </field>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hostel_room_view_search_inherit" model="ir.ui.view">
+        <field name="name">Hostel Room Search Inherit</field>
+        <field name="model">hostel.room</field>
+        <field name="inherit_id" ref="my_hostel.hostel_room_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="." position="inside">
+                <field name="floor_no"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hostel_room_view_tree_inherit" model="ir.ui.view">
+        <field name="name">Hostel Room Tree Inherit</field>
+        <field name="model">hostel.room</field>
+        <field name="inherit_id" ref="my_hostel.view_hostel_room_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='rent']" position="after">
+                <field name="capacity"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="hostel_room_view_search" model="ir.ui.view">
+        <field name="name">hostel.room.view.search</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="room_no"/>
+                <field name="hostel_id"/>
+                <field name="name"
+                       filter_domain="['|',
+                   ('name','iLike',self),
+                   ('room_no','=',self)]"/>
+                <filter string="High Rent" name="high_rent"
+                        domain="[('rent','&gt;',4000)]"/>
+                <filter string="High Capacity" name="high_capacity"
+                        domain="[('capacity','&gt;',2)]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Hostel" name="hostel"
+                            context="{'group_by':'hostel_id'}"/>
+                    <filter string="Floor" name="floor"
+                            context="{'group_by':'floor_no'}"/>
+                </group>
+                <searchpanel>
+                    <field name="hostel_id"
+                           icon="fa-building"
+                           enable_counter="1"/>
+                </searchpanel>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_hostel_room" model="ir.actions.act_window">
+        <field name="name">All Hostel Room</field>
+        <field name="res_model">hostel.room</field>
+        <field name="view_mode">tree,kanban,activity,form</field>
+        <field name="search_view_id" ref="hostel_room_view_search"/>
+        <field name="context">{
+            'lang':'en_US',
+            'default_lang':'en_US',
+            'default_capacity': 2,
+            'default_rent': 5000.0
+            }
+        </field>
+        <field name="domain">[('rent','&gt;',0.0), ('create_date','&lt;',current_date)]</field>
+    </record>
+
+    <record id="view_hostel_room_activity" model="ir.ui.view">
+        <field name="name">hostel.room.activity.view</field>
+        <field name="model">hostel.room</field>
+        <field name="arch" type="xml">
+            <activity string="Hostel Rooms">
+                <templates>
+                    <div t-name="activity-box">
+                        <div>
+                            <field name="name" dispaly="full"/>
+                            <field name="hostel_id" muted="1" dispaly="full"/>
+                        </div>
+                    </div>
+                </templates>
+            </activity>
+        </field>
+    </record>
+
+    <menuitem
+            id="menu_custom_hostel_room"
+            name="Hostel Room"
+            web_icon="my_hostel,static/description/icon.png"/>
+    <menuitem
+            id="menu_all_hostel_room"
+            parent="menu_custom_hostel_room"
+            action="action_hostel_room"
+            sequence="10"/>
+
+    <record id='assign_room_studeny_wizard_from' model="ir.ui.view">
+        <field name="name">assign room student wizard form view</field>
+        <field name="model">assign.room.student.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Assign room">
+                <sheet>
+                    <group>
+                        <field name="room_id"/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button string="update" name='add_room_in_student' class='btn-primary' type="object"/>
+                    <button string="cancel" class='btn-default' special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="action_assign_room_student_wizard">
+        <field name="name">Assign Room</field>
+        <field name="res_model">assign.room.student.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem id="hostel_assign_room_menu"
+              name="Assign Room"
+              parent="hostel_main_menu"
+              action="my_hostel.action_assign_room_student_wizard"
+              sequence="4"/>
+
+    <record id="view_hostel_student_form" model="ir.ui.view">
+        <field name="name">hostel.student.form.view</field>
+        <field name="model">hostel.student</field>
+        <field name="arch" type="xml">
+            <form string="Hostel Student">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="gender"/>
+                        <field name="hostel_id"/>
+                        <field name="room_id"/>
+                        <field name="status"/>
+                        <field name="admission_date"/>
+                        <field name="discharge_date"/>
+                        <field name="duration"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_hostel_student_calendar" model="ir.ui.view">
+        <field name="name">hostel.student.calendar.view</field>
+        <field name="model">hostel.student</field>
+        <field name="arch" type="xml">
+            <calendar date_start="admission_date"
+                      date_stop="discharge_date"
+                      color="hostel_id"
+                      event_open_popup="1">
+                <field name="name"/>
+                <field name="hostel_id"/>
+            </calendar>
+        </field>
+    </record>
+
+    <record id="view_hostel_student_graph" model="ir.ui.view">
+        <field name="name">hostel.student.graph.view</field>
+        <field name="model">hostel.student</field>
+        <field name="arch" type="xml">
+            <graph type="bar" stacked="1">
+                <field name="hostel_id" type="row"/>
+                <field name="gender" type="row"/>
+                <field name="duration" type="measure" string="Students"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="view_hostel_student_pivot" model="ir.ui.view">
+        <field name="name">hostel.student.pivot.view</field>
+        <field name="model">hostel.student</field>
+        <field name="arch" type="xml">
+            <pivot>
+                <field name="hostel_id" type="row"/>
+                <field name="status" type="col"/>
+                <field name="duration" type="measure" string="Students"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_hostel_student" model="ir.actions.act_window">
+        <field name="name">Students</field>
+        <field name="res_model">hostel.student</field>
+        <field name="view_mode">tree,calendar,graph,pivot,form</field>
+    </record>
+
+    <menuitem id="hostel_student_menu"
+              name="Students"
+              parent="hostel_main_menu"
+              action="my_hostel.action_hostel_student"
+              sequence="6"/>
+
+    <!-- Settings View -->
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.hostel</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="Hostel" name="my_hostel">
+                    <block title="Hostel User">
+                        <setting string="Hostel User">
+                            <field name="group_hostel_user"/>
+                            <div class="text-muted">
+                                Allow users to hostel user
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Settings Action -->
+    <record id="hostel_config_settings_action" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_id" ref="res_config_settings_view_form"/>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'my_hostel'}</field>
+    </record>
+
+    <!-- Settings Menu -->
+    <menuitem
+            name="Settings"
+            id="hostel_setting_menu"
+            parent="hostel_main_menu"
+            action="hostel_config_settings_action"
+            sequence="50"/>
+</odoo>

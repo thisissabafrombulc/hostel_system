@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="hostel_room_availability_list_view" model="ir.ui.view">
+        <field name="name">hostel.room.availability.list</field>
+        <field name="model">hostel.room.availability</field>
+        <field name="arch" type="xml">
+            <tree string="Room Availability">
+                <field name="room_id"/>
+                <field name="capacity"/>
+                <field name="rent"/>
+                <field name="total_students"/>
+            </tree>
+        </field>
+    </record>
+
+
+    <record id="hostel_room_availability_action" model="ir.actions.act_window">
+        <field name="name">Room Availability</field>
+        <field name="res_model">hostel.room.availability</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+
+    <menuitem
+        id="hostel_room_availability_menu"
+        name="Room Availability"
+        action="hostel_room_availability_action"
+        parent="hostel_main_menu"/>
+
+</odoo>

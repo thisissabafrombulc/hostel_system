@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+     <record id="main_category" model="hostel.category">
+        <field name="name">Boys Hostel</field>
+    </record>
+    <record id="main_hostel" model="hostel.hostel"
+            forcecreate="false">
+        <field name="name">Al Hamra Hostel</field>
+        <field name="hostel_code">H002</field>
+        <field name="capacity" eval="60"/>
+        <field name="rent" eval="50000.0"/>
+    </record>
+</odoo>
